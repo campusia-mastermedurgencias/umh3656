@@ -1,0 +1,83 @@
+{
+  "slug": "umh3656",
+  "name": "umh3656",
+  "tagline": "Emergencias médicas cardiovasculares fuera del hospital (UMH 3656)",
+  "description": "Seis laboratorios interactivos y un simulacro: calidad de la RCP básica, algoritmos europeos de taquicardia y bradicardia, perfiles de la insuficiencia cardiaca aguda, objetivos en las emergencias hipertensivas y código hipotermia. Máster en Medicina de Urgencias-Emergencias de la UMH.",
+  "eyebrow": "UMH 3656 · Máster Universitario en Medicina de Urgencias-Emergencias",
+  "h1": "Cada *latido*, a tiempo",
+  "lede": "Seis laboratorios y un simulacro de examen.",
+  "logo_icon": "chart",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3656 · Cardiovascular medical emergencies outside the hospital"
+    },
+    "pt": {
+      "title": "umh3656 · Emergências médicas cardiovasculares fora do hospital"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Luis Manuel Hernández Blasco",
+      "orcid": "0000-0001-7484-2452",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ricardo Serrano García",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisca López Sánchez",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Julián Vitaller Burillo",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    },
+    {
+      "name": "Juan Manuel Caturla Such",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    },
+    {
+      "name": "Virginia Pardo Correcher",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    },
+    {
+      "name": "José Cánovas Robles",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    }
+  ]
+}
